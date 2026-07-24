@@ -55,7 +55,7 @@ Automatic installation script for **Passwall2** on **OpenWrt 24.x / 25.x**.
 Run:
 
 ```sh
-wget -O Passwall_2.sh "https://raw.githubusercontent.com/Marmadd/Passwall-2/main/Passwall_2.sh" && chmod +x Passwall_2.sh && ./Passwall_2.sh
+wget -O Passwall_2.sh https://raw.githubusercontent.com/Marmadd/Passwall-2/main/Passwall_2.sh && chmod +x Passwall_2.sh && ./Passwall_2.sh
 ```
 
 ## 📁 Included Packages
