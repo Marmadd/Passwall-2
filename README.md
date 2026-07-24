@@ -99,7 +99,6 @@ wget -O Passwall_2.sh https://raw.githubusercontent.com/Marmadd/Passwall-2/main/
 ```
 ## 📸 Installer Preview
 
-```text
 =========================================
         Passwall2 Installer
 =========================================
@@ -134,6 +133,10 @@ Package Manager : apk
 
 [9/9] Cleaning temporary files...
       ✓ Done
+
+      Install Russian language?
+      1- Yes
+      2- No
 ```
 
 ---
