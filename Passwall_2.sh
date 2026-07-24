@@ -225,8 +225,8 @@ ok
 echo
 echo -e "${GREEN}Install Russian language pack?${NC}"
 echo
-echo "1)${GREEN} Yes ${NC}"
-echo "2)${RED} No ${NC}"
+echo "1)  Yes"
+echo "2)  No"
 echo
 
 printf "Selection [1-2]: "
