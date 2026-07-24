@@ -90,7 +90,7 @@ Package Manager : apk
 
 Passwall2 developers
 
-https://github.com/xiaorouji/openwrt-passwall
+https://github.com/Openwrt-Passwall
 
 Installer by **Marmadd**
 
