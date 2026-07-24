@@ -35,11 +35,6 @@ Automatic installation script for **Passwall2** on **OpenWrt 24.x / 25.x**.
 
 ---
 
-## 📦 Supported Architectures
-
-- aarch64_cortex-a53
-- aarch64_cortex-a72
-- x86_64
 ## 💻 Supported Architectures
 
 | Architecture | Status |
@@ -74,10 +69,20 @@ wget -O https://github.com/Marmadd/Passwall-2/releases/download/26.7.16-1/Passwa
 
 ## ⚙ Supported OpenWrt Versions
 
-| Version | Package Manager |
-|----------|-----------------|
-| OpenWrt 24.x | opkg |
-| OpenWrt 25.x | apk |
+| OpenWrt | Status | Package Manager |
+|---------|:------:|:---------------:|
+| 24.x.x | ✅ | opkg |
+| 25.x.x | ✅ | apk |
+| SNAPSHOT | ❌ | Not Supported |
+---
+
+## ⚠ Limitations
+
+The installer **does not support OpenWrt SNAPSHOT builds**.
+
+Please use an official **stable release** of OpenWrt (24.x or 25.x).
+
+SNAPSHOT builds may contain incompatible package repositories, which can cause installation failures.
 
 ---
 
