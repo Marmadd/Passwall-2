@@ -67,22 +67,16 @@ wget -O Passwall_2.sh https://raw.githubusercontent.com/Marmadd/Passwall-2/main/
 
 ---
 
-## ⚙ Supported OpenWrt Versions
+## 💻 System Requirements
 
-| OpenWrt | Status | Package Manager |
-|---------|:------:|:---------------:|
-| 24.x.x | ✅ | opkg |
-| 25.x.x | ✅ | apk |
-| SNAPSHOT | ❌ | Not Supported |
----
+| Requirement | Minimum |
+|-------------|---------|
+| **OpenWrt** | 24.x / 25.x Stable |
+| **RAM** | 256 MB |
+| **Free Storage** | 70 MB+ |
+| **Internet Connection** | Required |
 
-## ⚠ Limitations
-
-The installer **does not support OpenWrt SNAPSHOT builds**.
-
-Please use an official **stable release** of OpenWrt (24.x or 25.x).
-
-SNAPSHOT builds may contain incompatible package repositories, which can cause installation failures.
+> ⚠ OpenWrt **SNAPSHOT** builds are **not supported**.
 
 ---
 
