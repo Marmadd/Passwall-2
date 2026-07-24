@@ -1,3 +1,24 @@
+<p align="center">
+  <img src="https://openwrt.org/_media/logo.png" width="180">
+</p>
+
+<h1 align="center">Passwall2 Auto Installer</h1>
+
+<p align="center">
+Automatic Passwall2 Installer for OpenWrt 24.x / 25.x
+</p>
+
+<p align="center">
+
+![OpenWrt](https://img.shields.io/badge/OpenWrt-24.x%20%7C%2025.x-blue?style=for-the-badge)
+![Shell](https://img.shields.io/badge/Shell-BusyBox-green?style=for-the-badge)
+![License](https://img.shields.io/github/license/Marmadd/Passwall-2?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/Marmadd/Passwall-2?style=for-the-badge)
+
+</p>
+
+---
+
 # 🚀 Passwall2 Auto Installer
 
 Automatic installation script for **Passwall2** on **OpenWrt 24.x / 25.x**.
@@ -19,6 +40,16 @@ Automatic installation script for **Passwall2** on **OpenWrt 24.x / 25.x**.
 - aarch64_cortex-a53
 - aarch64_cortex-a72
 - x86_64
+## 💻 Supported Architectures
+
+| Architecture | Status |
+|--------------|:------:|
+| aarch64_cortex-a53 | ✅ |
+| x86_64 | ✅ |
+| aarch64_cortex-a72 | ✅ |
+| arm_cortex-a9 | 🚧 |
+| mipsel_24kc | 🚧 |
+| mips_24kc | 🚧 |
 
 > More architectures will be added in future releases.
 
@@ -29,7 +60,7 @@ Automatic installation script for **Passwall2** on **OpenWrt 24.x / 25.x**.
 Run:
 
 ```sh
-wget -O - 
+wget -O https://github.com/Marmadd/Passwall-2/releases/download/26.7.16-1/Passwall_2.sh && chmod 777 Passwall_2.sh && sh Passwall_2.sh
 ```
 
 ## 📁 Included Packages
@@ -67,11 +98,14 @@ wget -O -
 ## 📸 Preview
 
 ```
+## 📸 Installer Preview
+
+```text
 =========================================
         Passwall2 Installer
 =========================================
 
-OpenWrt Version : 25.12.5
+OpenWrt Version : 25.05.5
 Architecture    : aarch64_cortex-a53
 Package Manager : apk
 
@@ -81,7 +115,26 @@ Package Manager : apk
 [2/9] Removing dnsmasq...
       ✓ Done
 
-...
+[3/9] Installing dependencies...
+      ✓ Done
+
+[4/9] Downloading geoview...
+      ✓ geoview-0.2.6-r1_aarch64_cortex-a53.apk
+
+[5/9] Downloading tcping...
+      ✓ tcping-0.3-r1_aarch64_cortex-a53.apk
+
+[6/9] Downloading Passwall2...
+      ✓ luci-app-passwall2-26.7.16-r1.apk
+
+[7/9] Installing Xray-Core...
+      ✓ Done
+
+[8/9] Installing packages...
+      ✓ Done
+
+[9/9] Cleaning temporary files...
+      ✓ Done
 ```
 
 ---
